@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://pablitoessasito.github.io/sitemap.xml
+Sitemap: https://pablitoessasito.github.io/wt-bombing-calculator/sitemap.xml
